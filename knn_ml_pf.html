@@ -60,7 +60,7 @@
     <script>DOCUMENTATION_OPTIONS.pagename = 'knn_ml_pf';</script>
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
-    <link rel="prev" title="Conjuto de datos TEST Imputacion de Datos Faltantes" href="PreparacionTest.html" />
+    <link rel="prev" title="Logistico" href="logistico.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
   </head>
@@ -182,7 +182,10 @@
 <li class="toctree-l1"><a class="reference internal" href="contextualizacion.html"><strong>Contextualización</strong></a></li>
 <li class="toctree-l1"><a class="reference internal" href="EDA.html"><strong>Análisis Exploratorio de Datos (EDA)</strong></a></li>
 <li class="toctree-l1"><a class="reference internal" href="PreparacionTest.html"><strong>Conjuto de datos TEST Imputacion de Datos Faltantes</strong></a></li>
+<li class="toctree-l1"><a class="reference internal" href="logistico.html"><strong>Logistico</strong></a></li>
+
 <li class="toctree-l1 current active"><a class="current reference internal" href="#"><strong>Modelo k-NN</strong></a></li>
+
 
 
 
@@ -397,6 +400,7 @@ document.write(`
 <li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#lectura-de-la-matriz-de-confusion">Lectura de la matriz de confusión</a></li>
 <li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#lectura-rapida-curva-roc-auc-0-7471">Lectura rápida — Curva ROC (AUC = 0.7471)</a></li>
 <li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#impacto-de-k-en-roc-auc-cv">Impacto de <strong>k</strong> en ROC AUC (CV)</a></li>
+<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#conclusiones-k-nn">Conclusiones k-NN</a></li>
 </ul>
 
             </nav>
@@ -746,6 +750,15 @@ Matriz de confusión:
 <li><p>Pasar a <strong>ajuste de umbral</strong> y reporte final (ROC AUC, AUC-PR, matriz con el umbral elegido).</p></li>
 </ul>
 </section>
+<section class="tex2jax_ignore mathjax_ignore" id="conclusiones-k-nn">
+<h1>Conclusiones k-NN<a class="headerlink" href="#conclusiones-k-nn" title="Link to this heading">#</a></h1>
+<ul class="simple">
+<li><p><strong>Discriminación moderada</strong> (ROC AUC ≈ 0.75), pero <strong>recall muy bajo</strong> (1.45%) con umbral 0.5.</p></li>
+<li><p><strong>k=19, weights=’uniform’</strong> optimizan ROC AUC en CV (0.7415).</p></li>
+<li><p><strong>Ajustar umbral</strong> es crucial para mejorar recall y balancear precisión.</p></li>
+<li><p>k-NN es <strong>inteligible</strong> y fácil de implementar, pero puede ser lento en grandes datasets y sensible a la escala ademas tienen a ser malo con clases desbalanceadas.</p></li>
+</ul>
+</section>
 
     <script type="text/x-thebe-config">
     {
@@ -778,12 +791,12 @@ Matriz de confusión:
                   
 <div class="prev-next-area">
     <a class="left-prev"
-       href="PreparacionTest.html"
+       href="logistico.html"
        title="previous page">
       <i class="fa-solid fa-angle-left"></i>
       <div class="prev-next-info">
         <p class="prev-next-subtitle">previous</p>
-        <p class="prev-next-title"><strong>Conjuto de datos TEST Imputacion de Datos Faltantes</strong></p>
+        <p class="prev-next-title"><strong>Logistico</strong></p>
       </div>
     </a>
 </div>
@@ -815,6 +828,7 @@ Matriz de confusión:
 <li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#lectura-de-la-matriz-de-confusion">Lectura de la matriz de confusión</a></li>
 <li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#lectura-rapida-curva-roc-auc-0-7471">Lectura rápida — Curva ROC (AUC = 0.7471)</a></li>
 <li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#impacto-de-k-en-roc-auc-cv">Impacto de <strong>k</strong> en ROC AUC (CV)</a></li>
+<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#conclusiones-k-nn">Conclusiones k-NN</a></li>
 </ul>
 
   </nav></div>
